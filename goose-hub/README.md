@@ -1,6 +1,6 @@
 # goose 링크 허브 — sakjaelim.github.io/goose-hub
 
-`@goose.30755188` 브랜드용 링크 허브 정적 페이지입니다.
+`@goose.desk` 브랜드용 링크 허브 정적 페이지입니다.
 LittleLink(https://github.com/sethcottle/littlelink, MIT, Seth Cottle) 기반에 goose 테마를 얹었습니다.
 빌드 도구 없음 — 파일만 그대로 올리면 GitHub Pages에서 열립니다.
 
@@ -54,6 +54,6 @@ git add -A && git commit -m "update" && git push
 ## 버튼 목록 (활성)
 
 1. 🏠 집쥽쥽 — 매물·공공임대·청약 지도 → 집쥽쥽 공개 링크
-2. 인스타그램 `@goose.30755188` → https://www.instagram.com/goose.30755188/
-3. 스레드 `@goose.30755188` → https://www.threads.net/@goose.30755188
-4. 맞춤 생활 도구 제작 문의 (DM) → https://www.instagram.com/goose.30755188/
+2. 인스타그램 `@goose.desk` → https://www.instagram.com/goose.desk/
+3. 스레드 `@goose.desk` → https://www.threads.net/@goose.desk
+4. 맞춤 생활 도구 제작 문의 (DM) → https://www.instagram.com/goose.desk/
