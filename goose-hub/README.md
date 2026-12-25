@@ -27,9 +27,9 @@ python3 -m http.server 8765 --directory downloads/goose_hub_site
 
 ## 배포 (완료 — 2026-12-25)
 
-- 저장소: `SakJaeLim/goose-hub` (Public) → GitHub Pages `main` / `/ (root)`
+- 위치: `SakJaeLim/SakJaeLim.github.io` 저장소의 `goose-hub/` 폴더 (GitHub Pages는 이미 켜져 있음)
 - 공개 주소: https://sakjaelim.github.io/goose-hub/
-- 수정 후에는 이 폴더에서 커밋·push만 하면 1~2분 안에 반영됩니다.
+- 수정 후에는 `goose-hub/` 폴더를 커밋·push만 하면 1~2분 안에 반영됩니다.
 
 ```bash
 git add -A && git commit -m "update" && git push
